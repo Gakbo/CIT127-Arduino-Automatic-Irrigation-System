@@ -161,6 +161,7 @@ The documents are published as they were submitted.
 | **Course** | CIT-127: Introduction to Computer Maintenance |
 | **Project** | Electronic circuit project with a breadboard and Arduino (at least one sensor) |
 | **Semester** | Spring 2025 |
+| **Advisor** | Dr. Muhammad Faisal |
 | **Author** | [Gakbo](https://github.com/Gakbo) and team |
 
 ---
