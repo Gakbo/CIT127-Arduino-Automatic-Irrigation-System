@@ -98,11 +98,11 @@ From the team's report:
 
 | Member | Role |
 |---|---|
-| Member 1 | Team leader; project management and integration |
-| Member 2 | Hardware setup (wiring, assembly) |
-| Member 3 | Software development (Arduino code) |
-| Member 4 | LCD display and UI design |
-| Member 5 | Testing and documentation |
+| Mohammed Khalil Al Saeed | Team leader; project management and integration |
+| Asem Abdulaziz AlSabt | Hardware setup (wiring, assembly) |
+| Mohammad Alharbi | Software development (Arduino code) |
+| Hadi Ali Alsafwani | LCD display and UI design |
+| Abdullah Alhammad | Testing and documentation |
 
 ---
 
@@ -115,7 +115,7 @@ From the team's report:
 | [`docs/Automatic Irrigation System.pptx`](docs/Automatic%20Irrigation%20System.pptx) | 16-slide presentation |
 | [`docs/photos/`](docs/photos) | Photos of the prototype |
 
-The students' names and IDs and the instructor's name were removed from these files and their document properties. The students are listed as Member 1–5. Nothing else was changed.
+In the published documents, the students' **ID numbers** and the instructor's name were removed and the document properties anonymized; the students appear there as Member 1–5. Their **names and roles are credited in the [Team Roles](#-team-roles) section above**. Nothing else was changed.
 
 | Title slide | Team contributions |
 |:---:|:---:|
