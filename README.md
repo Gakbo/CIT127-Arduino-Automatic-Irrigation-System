@@ -104,6 +104,17 @@ From the team's report:
 | Hadi Ali Alsafwani | LCD display and UI design |
 | Abdullah Alhammad | Testing and documentation |
 
+### 📅 Project schedule
+
+Planned timeline from the proposal (weeks are **weeks of the semester**):
+
+| Week | Task | Responsible member |
+|---|---|---|
+| Week 11 | Research components, finalize design, and assign roles | Mohammed Khalil Al Saeed |
+| Week 12 | Procure components and set up hardware (sensor, pump, wiring) | Asem Abdulaziz AlSabt & Abdullah Alhammad |
+| Week 13 | Develop Arduino code for moisture sensing and pump activation | Mohammad Alharbi |
+| Week 14 | Test system under different soil conditions; debug errors | Hadi Ali Alsafwani |
+
 ---
 
 ## 📑 Documents
